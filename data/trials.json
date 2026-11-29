@@ -13794,5 +13794,159 @@
         "sourceDate": "2026-03-25"
       }
     ]
+  },
+  {
+    "id": "nest-bot-bal",
+    "name": "NEST · 术前BOT＋BAL双免疫",
+    "cancer": "结肠癌",
+    "category": "colon",
+    "setting": "非转移性可切除结肠癌 · 新辅助双免疫",
+    "patientGroup": "成年、初治、非转移性可切除结肠腺癌；分析24名受试者，含两名同步双原发，共26个肿瘤（pMMR 22、dMMR 4）；14/24为影像T3+。",
+    "molecular": "pMMR与dMMR（IHC）分别报告",
+    "molecularTags": [],
+    "line": "初治／术前",
+    "design": "美国单中心、非随机、开放Ⅱ期；两种给药时序顺序入组，无未治疗或标准治疗对照",
+    "phase": "Ⅱ",
+    "n": "26签署同意；24满足条件、接受治疗并手术；病理分析26个肿瘤，安全分析24人。A组排除两例（直肠未切、后证实隐匿转移）。",
+    "arms": [
+      "NEST-1 A：BOT第1天＋BAL第1、15天 → 第二剂BAL后1–6周手术（10人，7 pMMR、3 dMMR）",
+      "NEST-2 B/C：BOT第1天＋BAL第1、15、29、43天 → 第四次计划给药后1–6周手术（14人；B组13 pMMR、C组1 dMMR）"
+    ],
+    "primaryEndpoint": "术前安全性、手术可行性及切除标本病理缓解；MPR定义为肿瘤床残余活癌≤10%。A/B合并pMMR是预设次要、按肿瘤分析。",
+    "results": [
+      "按患者的原登记pOR：A组7/10（70%，混合MMR）、B组8/13（62%，均pMMR）；A组pMMR为4/7。不能比较两种疗程。",
+      "pMMR预设合并肿瘤分析：MPR 9/22（41%，95% CI 21–64%），pCR 7/22（32%，95% CI 14–55%），>50%病理退缩13/22（59%，95% CI 36–79%）。A组pMMR MPR 2/7，B组7/15；不是随机疗程比较。",
+      "dMMR肿瘤MPR 4/4（100%，95% CI 40–100%），其中pCR 2/4。同意后的治疗和病理分母不同，不作ITT疗效外推。",
+      "作者报告未延迟计划手术；自治疗至手术中位29天（A）和55天（B/C），窗口不同。基线ctDNA阳性且有术前配对的8人中7人转阴；不是MRD指导研究。"
+    ],
+    "followup": "2026-03-31截止，中位随访A 32.2月、B/C 23.5月；未观察到CRC复发，样本小且无对照，不解释为普遍生存获益。",
+    "safety": "无4级毒性或死亡。A组1例3级疲乏；登记A组10人中2人有可疑/可能/明确治疗相关的3–4级严重AE指标。B/C组3例3级结肠炎/腹泻、1例2级肌炎/心肌炎；5/14未接受第4剂BAL，勿与退出研究混用。24人中2例Clavien–Dindo 1级术后并发症。",
+    "limitations": "无随机对照、两时序到手术的时间不同；联合层汇总按肿瘤而非独立病人，dMMR仅4个。组织、分子相关性与术前ctDNA为部分病例探索；无长期获益及免手术或辅助治疗替代依据。",
+    "practiceImpact": "pMMR出现病理活性，支持对照试验，而不是更改结肠癌手术或术后标准方案。",
+    "status": "同行评议Ⅱ期 · 非随机早期信号",
+    "publicationDate": "2026-08-26",
+    "verifiedAt": "2026-11-29",
+    "lastVerified": "2026-11-29",
+    "registryId": "NCT05571293",
+    "registrationId": "NCT05571293",
+    "sources": [
+      {
+        "title": "Clinical Cancer Research 正式正文（原刊线上2026-08-26；11-16卷期）",
+        "url": "https://doi.org/10.1158/1078-0432.CCR-26-0998"
+      },
+      {
+        "title": "PMC 同行评议正文与补充资料",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771611/"
+      },
+      {
+        "title": "ClinicalTrials.gov 登记结果：A/B队列pOR按患者报告",
+        "url": "https://clinicaltrials.gov/study/NCT05571293?tab=results"
+      }
+    ],
+    "keywords": [
+      "NEST",
+      "NEST-1",
+      "NEST-2",
+      "botensilimab",
+      "balstilimab",
+      "BOT",
+      "BAL",
+      "pMMR",
+      "dMMR",
+      "新辅助",
+      "MPR",
+      "pCR"
+    ],
+    "comparisonGroup": "可切除结肠癌 · 分层新辅助免疫",
+    "evidenceLevel": "peer-reviewed nonrandomized phase II with registry results",
+    "reviewStatus": "verified",
+    "changeNote": "初录全文与登记；区分26签署、24治疗与26个肿瘤，按患者pOR与按肿瘤MPR不混用。",
+    "conclusion": "完全切除前的双免疫在小样本中出现病理缓解；是活性信号，非比较疗效。",
+    "scheme": {
+      "population": "成年、初治、非转移性可切除结肠腺癌；分析24名受试者，含两名同步双原发，共26个肿瘤（pMMR 22、dMMR 4）；14/24为影像T3+。",
+      "allocation": "开放非随机；A、B/C顺序入组",
+      "arms": [
+        {
+          "label": "A（NEST-1）",
+          "steps": [
+            "术前一次BOT和两次BAL",
+            "第二次BAL后1–6周计划切除"
+          ]
+        },
+        {
+          "label": "B/C（NEST-2）",
+          "steps": [
+            "术前一次BOT和计划四次BAL",
+            "第四次计划BAL后1–6周计划切除"
+          ]
+        }
+      ],
+      "primaryEndpoint": "术前安全性、手术可行性及切除标本病理缓解；MPR定义为肿瘤床残余活癌≤10%。A/B合并pMMR是预设次要、按肿瘤分析。",
+      "sourceUrl": "https://doi.org/10.1158/1078-0432.CCR-26-0998"
+    },
+    "resultCharts": [
+      {
+        "title": "NEST：按肿瘤的主要病理缓解",
+        "type": "proportion",
+        "endpoint": "MPR",
+        "timepoint": "手术切除时",
+        "population": "肿瘤层面病理分析；2名受试者各有2个同步原发。不同MMR层非随机比较。",
+        "unit": "%",
+        "arms": [
+          {
+            "label": "pMMR",
+            "value": 41,
+            "n": 22,
+            "ciLow": 21,
+            "ciHigh": 64
+          },
+          {
+            "label": "dMMR",
+            "value": 100,
+            "n": 4,
+            "ciLow": 40,
+            "ciHigh": 100
+          }
+        ],
+        "hr": null,
+        "hrCiLow": null,
+        "hrCiHigh": null,
+        "pValue": null,
+        "note": "pMMR 9/22，dMMR 4/4；各层独立估计，无组间检验。",
+        "sourceUrl": "https://doi.org/10.1158/1078-0432.CCR-26-0998",
+        "sourceDate": "2026-08-26"
+      },
+      {
+        "title": "NEST：按肿瘤的病理完全缓解",
+        "type": "proportion",
+        "endpoint": "pCR",
+        "timepoint": "手术切除时",
+        "population": "肿瘤层面病理分析；2名受试者各有2个同步原发。不同MMR层非随机比较。",
+        "unit": "%",
+        "arms": [
+          {
+            "label": "pMMR",
+            "value": 32,
+            "n": 22,
+            "ciLow": 14,
+            "ciHigh": 55
+          },
+          {
+            "label": "dMMR",
+            "value": 50,
+            "n": 4,
+            "ciLow": null,
+            "ciHigh": null
+          }
+        ],
+        "hr": null,
+        "hrCiLow": null,
+        "hrCiHigh": null,
+        "pValue": null,
+        "note": "pMMR 7/22，dMMR 2/4；dMMR未报告该终点的区间。不是疗程或分子层疗效比较。",
+        "sourceUrl": "https://doi.org/10.1158/1078-0432.CCR-26-0998",
+        "sourceDate": "2026-08-26"
+      }
+    ]
   }
 ]

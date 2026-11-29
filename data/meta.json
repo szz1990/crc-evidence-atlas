@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "publishedAt": "2026-11-03T11:31:53Z",
-  "lastSourceFetchAt": "2026-11-28T00:59:08Z",
-  "lastClinicalVerificationAt": "2026-11-28",
-  "curatedCount": 118,
-  "updateStatus": "Review completed; two supportive care RCTs added; 118 studies and 143 charts",
+  "lastSourceFetchAt": "2026-11-29T00:07:01Z",
+  "lastClinicalVerificationAt": "2026-11-29",
+  "curatedCount": 119,
+  "updateStatus": "Review completed; NEST phase II added; 119 studies and 145 charts",
   "reviewPolicy": "Primary-source verification required before inclusion or numeric updates; do not conflate fetched with verified",
   "history": [
     {
@@ -176,9 +176,14 @@
       "date": "2026-11-28",
       "type": "review",
       "note": "检索170篇新索引、25项登记、3条勘误相关元数据；既有研究13批、118条去重。复核10项，补录氯叶绿酸TNT减毒与度洛西汀预防OIPN阴性Ⅱ期；原临床卡未改。"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "review",
+      "note": "检索70篇新索引、25项登记、2条勘误相关元数据；既有研究13批、94条去重。复核10项，补录NEST正式Ⅱ期，既有临床卡不改，FIRM02及其他新登记仅方案。"
     }
   ],
-  "lastSourceReviewAt": "2026-11-28T00:59:08.205920+00:00",
+  "lastSourceReviewAt": "2026-11-29T00:07:54.188025+00:00",
   "lastRegulatoryVerificationAt": "2026-11-26",
   "lastTargetedSourceFetchDate": "2026-11-15",
   "lastTargetedSourceReviewAt": "2026-11-15T06:22:16.112781+00:00"

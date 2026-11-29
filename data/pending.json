@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "status": "unreviewed-for-curated-inclusion",
   "items": [
     {
@@ -1140,7 +1140,7 @@
       "reviewedAt": "2026-11-25T00:52:35.108366+00:00"
     },
     {
-      "title": "CHOICE II：11月25日正式论文，仍待全文核对",
+      "title": "CHOICE II：正式研究与登记分母",
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/43084781/",
         "https://doi.org/10.1002/advs.78907",
@@ -1149,9 +1149,9 @@
       "pmid": "43084781",
       "registryId": "NCT05215379",
       "linkedCuratedId": "choice-ii",
-      "sourceLevel": "pending-fulltext",
-      "reason": "Advanced Science及DOI元数据和PubMed摘要可核，Wiley正文、PDF、XML未取得。180例随机、mITT 85/84；初次cCR 36.5%/17.9%，绝对差18.6个百分点（95% CI 5.5–31.7），RR 2.04（95% CI 1.19–3.50），P=.007。论文摘要AE对照64.3%，会议为66.3%，待核安全性分母及分级、器官保留/局部再生长和随机后排除；暂不覆盖原会议记录。",
-      "reviewedAt": "2026-11-26T00:21:29.210582+00:00"
+      "sourceLevel": "pending-full-article",
+      "reason": "Wiley全文仍未取得，保留前次独立摘要和结论。登记显示实际入组201、主要cCR窗口字段2年；正式报告摘要180随机、169 mITT。登记入组不可代替随机或疗效分母，不尝试填补差额。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
     },
     {
       "title": "荷兰pT1高危结肠癌局切后补充手术登记队列",
@@ -1338,7 +1338,82 @@
       "sourceLevel": "pending-conference-detail",
       "reason": "2025 ESMO原摘要22例入组、18例根治术、pCR 4/18；当时排除cT2–3N0。2026厂商预览非正式会议原件，待核3544P的纳排、筛选流向和RT暴露，不写入更新率；单臂不能估计口服药增量。",
       "reviewedAt": "2026-11-28T00:59:08.205920+00:00"
+    },
+    {
+      "title": "RESPONDER-TME：侧方结节缩小后仅TME",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43103187/",
+        "https://doi.org/10.1016/j.suronc.2026.102623"
+      ],
+      "pmid": "43103187",
+      "sourceLevel": "pending-full-article",
+      "reason": "正式摘要：韩国八中心回顾性451例，基线侧方结节短径≥5 mm、nCRT后＜5 mm，仅TME；中位56.5月，孤立侧方复发12例，任何侧方复发20例；竞争风险5年2.8%（95% CI 1.5–4.7%）及4.8%（3.0–7.1%）。无清扫对照，待全文核结节站位、影像及亚组，不能证明同等或普遍安全。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "术后西梅与低位前切除综合征：早期预防",
+      "sources": [
+        "https://doi.org/10.3393/ac.2025.00514.0073",
+        "https://pubmed.ncbi.nlm.nih.gov/41382254/"
+      ],
+      "registryId": "KCT0006085",
+      "pmid": "41382254",
+      "sourceLevel": "pending-provenance-and-tables",
+      "reason": "开放、评估者盲，论文130随机、118完成，术后3周重度10/55 vs39/63；不是已确立重度LARS治疗或长期终点。原文指定CRiS KCT0006085；同院同名NCT05907642实际65、主要为第21天评分，尚未确认对应。表4分项SD与评分取值约束、表5效应编码需澄清，不转为正式效果卡。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "FIRM02：mFOLFOX6 ± 斯鲁利单抗随机Ⅱ期",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07381400",
+        "https://www.asco.org/abstracts-presentations/255239"
+      ],
+      "registryId": "NCT07381400",
+      "relatedRegistryId": "NCT06688786",
+      "sourceLevel": "protocol-only",
+      "reason": "官方登记核实新华医院、128计划、1:1开放随机。MSS/pMMR，距肛缘≤15 cm、cT3–4或N1/2；均六周期mFOLFOX6后手术，试验组加斯鲁利单抗，术后第7天pCR主要。括约肌保留不是免手术器官保留。无结果；是FIRM后续方案，不是早期低位N0对照数据。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "GFH375＋西妥昔单抗：KRAS G12D 后线随机Ⅲ期",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07913360"
+      ],
+      "registryId": "NCT07913360",
+      "sourceLevel": "protocol-only",
+      "reason": "11月27日更新；预计368，开放随机。中央确认KRAS G12D，既往系统治疗进展或不耐受，题名限定含奥沙利铂、氟嘧啶及伊立替康难治；对照研究者择呋喹替尼、TAS-102或瑞戈非尼。BICR-RECIST 1.1 PFS和OS为主要终点；未发结果，不能沿用较早组合或单药数据。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "VS-7375：KRAS G12D mCRC 多队列Ⅱ期",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07659795"
+      ],
+      "registryId": "NCT07659795",
+      "sourceLevel": "protocol-only",
+      "reason": "11月27日更新；预计150。登记列随机、可交叉及结局评估者盲；含第二线单药/联合抗EGFR、后线用药与一线联合西妥昔单抗及mFOLFOX的不同部分。二线BICR确认ORR，以及分部分安全，均非已验证结果；与GFH375Ⅲ期不合并。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "METIMMOX-3：分子富集MSS/pMMR一线试验",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07962773"
+      ],
+      "registryId": "NCT07962773",
+      "sourceLevel": "protocol-only",
+      "reason": "11月27日登记，预计77；不可切除腹部转移、TMB中间范围或BRAF V600E富集，FLOX/FOLFOX＋贝伐珠单抗与替雷利珠单抗交替，开放单臂Ⅱ期，主要PFS。无随机增量证据或结果。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
+    },
+    {
+      "title": "CLAUDIA：Ⅳ期根治意向治疗后ctDNA引导再影像与治疗",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07962565"
+      ],
+      "registryId": "NCT07962565",
+      "sourceLevel": "protocol-only",
+      "reason": "11月27日登记，预计272。阶段1对常规CT无证据、ctDNA阳性者加肝MRI和FDG-PET，主要为额外影像检出；持续双时点阳性而附加影像阴性进入阶段2。登记主要疗效列A臂1年DFS，对照历史15%；B臂含安全导入，无正式组间比较。无结果，不能外推Ⅱ–Ⅲ期MRD。",
+      "reviewedAt": "2026-11-29T00:07:54.188025+00:00"
     }
   ],
-  "lastReviewNote": "氯叶绿酸全文已核并转正；COPEC主报告、FIRM/SCAR更新待核；ChiCTR两项和FOREST未替作疗效证据。"
+  "lastReviewNote": "NEST核全文独立收录；UNICORN原登记号正确；CHOICE II与RESPONDER-TME待全文，FIRM02等仅方案。"
 }
